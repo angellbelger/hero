@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>SmartGPA — GPA Calculator — Angell Bëlger</title>
+  <title>ChatGPA — GPA Calculator — Angell Bëlger</title>
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta content="Converts grades from the Brazilian 0–10 scale to the international 0–4 format, giving students a reliable reading of their GPA." name="description">
+  <meta content="Track a whole degree, not a single grade: ChatGPA converts any grading scale to a 4.0 GPA, plans the grades you need and simulates what comes next." name="description">
 
   <!-- Favicons -->
   <link href="../img/favicon.png" rel="icon">
@@ -55,10 +55,10 @@
 <header class="hero proj">
   <span class="proj-glow" aria-hidden="true"></span>
   <div class="hero-inner">
-    <img class="proj-icon" src="../img/logos/gpa.png" alt="GPA Calculator logo" onerror="this.remove()">
+    <img class="proj-icon" src="../img/logos/gpa2.png" alt="ChatGPA logo" onerror="this.remove()">
     <span class="kicker">Software &nbsp;·&nbsp; Web application</span>
-    <h1 class="hero-title">GPA Calculator</h1>
-    <p class="hero-dek">Converts grades from the Brazilian 0–10 scale to the international 0–4 format, giving students a reliable reading of their GPA.</p>
+    <h1 class="hero-title">ChatGPA</h1>
+    <p class="hero-dek">Track a whole degree, not a single grade: ChatGPA converts any grading scale to a 4.0 GPA, plans the grades you need and simulates what comes next.</p>
   </div>
 </header>
 <!--/ Hero End /-->
@@ -86,45 +86,58 @@
         </p>
 
         <p>
-          To assist students from educational systems employing a 0 to 10 grading scale, we have developed <strong>SmartGPA</strong>. More than a converter, it is a tool to follow academic performance over a whole programme: students record their courses once and see, at any moment, where their GPA stands and what it will take to reach the one they need for international applications.
+          <strong>ChatGPA</strong> — formerly SmartGPA — was developed by Angell Bëlger in collaboration with Matheus Tomoto to help students from any grading system speak the language of international applications. More than a converter, it follows academic performance over a whole programme: students record their courses once and can see, at any moment, where their GPA stands and what it will take to reach the one they need.
         </p>
+
+        <h2>A clean start</h2>
+
+        <p>
+          The first screen asks for one decision: the institution’s grading system. ChatGPA defaults to the US 4.0 scale with letter grades (+/−) and supports others — such as the Brazilian 0–10 scale, converted linearly at grade × 0.4. Courses can be added one by one or many at once, and a sample dataset lets anyone explore before entering their own record.
+        </p>
+
+        <figure class="shot">
+          <div class="frame"><img src="../img/screen/chatgpa/01-start.webp" alt="ChatGPA empty state inviting the user to start an academic record" loading="lazy" decoding="async"></div>
+          <figcaption><b>01</b>Start your academic record — choose a scale, add courses or explore with sample data.</figcaption>
+        </figure>
 
         <h2>Your GPA at a glance</h2>
 
         <p>
-          Each course is recorded with its grade on the 0–10 scale, credits, semester and status. SmartGPA converts it — linearly, grade × 0.4, shown at the top of the screen — and keeps the cumulative GPA, credits earned, number of courses and semesters, highest and lowest grades and the target always in view. A <em>How this was calculated</em> link opens the working behind the number, and the GPA-over-time chart fills in as courses are assigned to semesters.
+          As courses are added, the cumulative GPA updates instantly, alongside credits earned, number of courses and semesters, highest and lowest grades and the target. A <em>How this was calculated</em> link shows the working behind every number, and the GPA-over-time chart fills in as courses are assigned to semesters.
         </p>
 
         <figure class="shot">
-          <div class="frame"><img src="../img/screen/smartgpa/01-overview.webp" alt="SmartGPA overview with cumulative GPA, credit statistics and the course entry form" loading="lazy" decoding="async"></div>
-          <figcaption><b>01</b>Overview — cumulative GPA, credits, highest and lowest grades, target status and the course entry form.</figcaption>
+          <div class="frame"><img src="../img/screen/chatgpa/02-overview.webp" alt="ChatGPA overview: cumulative GPA, credit statistics and the course entry form" loading="lazy" decoding="async"></div>
+          <figcaption><b>02</b>Overview — cumulative GPA, credits and the statistics that matter, always in view.</figcaption>
         </figure>
 
-        <p>
-          The workspace is organised in tabs — <strong>Courses</strong>, <strong>Insights</strong>, <strong>Goal</strong>, <strong>What-if</strong>, <strong>Convert</strong> and <strong>Scale &amp; settings</strong> — with a <strong>Data</strong> download menu in the header.
-        </p>
-
-        <h2>Plan for a target</h2>
+        <h2>Every course, organised</h2>
 
         <p>
-          The <strong>Goal</strong> tab answers the question every applicant asks: <em>what do I need from here?</em> Given a target cumulative GPA and the credits still to come, it calculates the average required — in GPA points and as a grade on the 0–10 scale — tells whether the target is achievable, and shows the formula and the possible final range.
+          Courses can be searched by name, code or note, filtered by status and grouped by semester or academic year. Each group shows its own GPA and credits, with a breakdown of how every grade contributes to the result.
         </p>
 
         <figure class="shot">
-          <div class="frame"><img src="../img/screen/smartgpa/02-goal.webp" alt="SmartGPA Goal tab showing the average needed to reach a target GPA, with the formula" loading="lazy" decoding="async"></div>
-          <figcaption><b>02</b>Goal — the average needed over the remaining credits, with the formula and the possible final range.</figcaption>
+          <div class="frame"><img src="../img/screen/chatgpa/03-courses.webp" alt="ChatGPA course list with grades, points, credits and group GPA" loading="lazy" decoding="async"></div>
+          <figcaption><b>03</b>Courses — grade, points and credits per course, with the group’s GPA.</figcaption>
         </figure>
 
-        <h2>Simulate before it happens</h2>
+        <h2>Ask “what if?”</h2>
 
         <p>
-          A slider projects the cumulative GPA for any future average, charted against the target. Beside it, <em>Impact of one course</em> lists every possible grade in the next course — its points, the resulting GPA and the change — so a student knows exactly what is at stake before the exam.
+          The <strong>What-if</strong> tab opens a simulation mode: change grades, add hypothetical courses and compare the projected GPA with the actual one — without ever touching the real record. Alongside it, the <strong>Goal</strong> tab calculates the average needed to reach a target GPA, and <strong>Convert</strong> translates grades between scales.
         </p>
 
         <figure class="shot">
-          <div class="frame"><img src="../img/screen/smartgpa/03-simulate.webp" alt="SmartGPA simulation of future average and the impact of the next course on the GPA" loading="lazy" decoding="async"></div>
-          <figcaption><b>03</b>Simulation — projected cumulative GPA and the impact of every possible grade in the next course.</figcaption>
+          <div class="frame"><img src="../img/screen/chatgpa/04-what-if.webp" alt="ChatGPA What-if simulation comparing actual and projected GPA" loading="lazy" decoding="async"></div>
+          <figcaption><b>04</b>What-if — a safe space to simulate the semester ahead.</figcaption>
         </figure>
+
+        <h2>Private by design</h2>
+
+        <p>
+          ChatGPA has no account and no server: the data stays in the student’s own browser and nothing is uploaded. The <strong>Data</strong> menu makes regular backups easy, and a dark mode keeps long planning sessions comfortable.
+        </p>
 
         <div class="cta-row">
           <a class="btn-ink" href="https://angellbelger.github.io/smartGPACalculator/" target="_blank" rel="noopener">Open the calculator</a>
@@ -161,7 +174,7 @@
           <ul class="toc">
             <li><a href="data-criminis.html"><span class="n">No. 01</span>Data-Criminis</a></li>
             <li><a href="government.html"><span class="n">No. 02</span>Government</a></li>
-            <li><a href="gpa_calculator.html" class="current"><span class="n">No. 03</span>GPA Calculator</a></li>
+            <li><a href="gpa_calculator.html" class="current"><span class="n">No. 03</span>ChatGPA</a></li>
             <li><a href="code_generator.html"><span class="n">No. 04</span>Code Generator</a></li>
             <li><a href="daria.html"><span class="n">No. 05</span>D.A.R.I.A</a></li>
             <li><a href="neon_focus.html"><span class="n">No. 06</span>Neon Focus</a></li>
