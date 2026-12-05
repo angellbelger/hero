@@ -215,6 +215,23 @@
   .post .ft .au img{width:22px;height:22px;border-radius:50%;object-fit:cover;}
   .post.soon{opacity:.72;}
 
+  /* ---------- 06 · the final problem ---------- */
+  .fp{display:grid;grid-template-columns:minmax(260px,440px) 1fr;gap:64px;align-items:center;}
+  .fp-photo{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:var(--bg-2,#0b0d12);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(0,0,0,.9);}
+  .fp-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;filter:grayscale(.2) brightness(.92);transition:transform 1.6s cubic-bezier(.16,1,.3,1),filter .8s ease;}
+  .fp:hover .fp-photo img{transform:scale(1.03);filter:none;}
+  .fp-tag{display:inline-block;border-radius:999px;padding:7px 14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#fff;}
+  .fp-q{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:clamp(30px,4vw,56px);line-height:1.12;letter-spacing:-.01em;color:#fff;}
+  @media (max-width:900px){
+    .fp{grid-template-columns:1fr;gap:30px;}
+    .fp-photo{max-width:440px;}
+  }
+  @media (max-width:640px){
+    .fp-photo{max-width:none;}
+    .fp-q{margin-top:18px;}
+  }
+  @media (prefers-reduced-motion:reduce){.fp-photo img{transition:none;}.fp:hover .fp-photo img{transform:none;}}
+
   /* ---------- contact ---------- */
   .contact-band{
     position:relative;margin-top:78px;background:var(--slate) center/cover no-repeat;padding:78px 24px 40px;
@@ -305,9 +322,10 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#home" class="active">Home</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#blog">Deduction</a></li>
       <li><a href="#service">Softwares</a></li>
       <li><a href="#work">Work</a></li>
-      <li><a href="#blog">Deduction</a></li>
+      <li><a href="#stories">Stories</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -348,17 +366,96 @@
       </p>
       <div class="cta">
         <a class="btn-ink" href="cv.html">Curriculum Vitae</a>
-        <a class="btn-line" href="#blog">Investigations &amp; Articles</a>
+        <a class="btn-line" href="#blog">Investigations, Articles &amp; Projects</a>
       </div>
     </div>
   </div>
 </section>
 <!--/ About End /-->
 
+<!--/ Deduction Start /-->
+<section id="blog" class="band">
+  <div class="band-h rv">
+    <div><span class="idx">01 — Deduction</span><h2>Investigations, Articles &amp; Projects</h2></div>
+    <p>Articles, projects, and investigations. Focused on massive results and world-changing impact.</p>
+  </div>
+
+  <div class="posts">
+
+    <a class="post rv" href="pages/imitation_learning.html">
+      <div class="ph"><img src="img/work-8.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Article</span>
+        <h3>The Imitation Game to Imitation Learning</h3>
+        <p>Egocentric Capture of Human Inspection Behaviour for Autonomous Drone-Based Infrastructure Assessment. At the University of Galway.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>Jan 2027</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" href="pages/southern_wind.html">
+      <div class="ph"><img src="img/work-10.webp" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/work-10.jpg'"></div>
+      <div class="bd">
+        <span class="cat">Project</span>
+        <h3>The Southern Wind</h3>
+        <p>He came from the South — and every paper process of SEGMUC moved into one system, at one address.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>SEGMUC</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" href="pages/imitation_game.html">
+      <div class="ph"><img src="img/work-7.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Article</span>
+        <h3>The Imitation Game in Police Intelligence Systems</h3>
+        <p>Data-Criminis: paper archives to sub-second search, and integration with the national SINESP database.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>Oct 2024</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" href="pages/mind_palace.html">
+      <div class="ph"><img src="img/work-2.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Science of Deduction</span>
+        <h3>Mind Palace</h3>
+        <p>A poet walks out of a collapsing banquet hall, walks back in inside his mind, and the art of memory is born.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>24 Mar 2020</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post soon rv" href="#">
+      <div class="ph"><img src="img/work-6.0.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Investigation</span>
+        <h3>The Eye</h3>
+        <p>Case study — mastering the art of perception.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+<!--/ Deduction End /-->
+
+
 <!--/ Softwares Start /-->
 <section id="service" class="band">
   <div class="band-h rv">
-    <div><span class="idx">01 — Softwares</span><h2>Softwares</h2></div>
+    <div><span class="idx">02 — Softwares</span><h2>Softwares</h2></div>
     <p>Some software developed.<span class="hover-hint"> Hover a project to preview it.</span></p>
   </div>
 
@@ -401,18 +498,6 @@
       <span class="live" aria-hidden="true"><i></i>Preview</span>
       <div class="cap">
         <div><h3>Neon Focus</h3><span class="desc">Pomoro has improved to offer a more immersive and engaging user experience.</span></div>
-        <span class="go glass" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </a>
-
-    <a class="tile rv" href="softwares/government.html" data-frames="img/screen/segmuc/01-home.webp, img/screen/segmuc/02-about.webp, img/screen/segmuc/03-services.webp">
-      <div class="media">
-        <img class="thumb" src="img/screen/segmuc/01-home.webp" alt="SEGMUC — official website" loading="lazy" decoding="async">
-      </div>
-      <span class="shade"></span><span class="shade-h"></span>
-      <span class="live" aria-hidden="true"><i></i>Preview</span>
-      <div class="cap">
-        <div><h3>Government</h3><span class="desc">Official website of the municipal public security department, centralising information for the population and for the agents who serve it.</span></div>
         <span class="go glass" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
       </div>
     </a>
@@ -473,7 +558,7 @@
 <!--/ Portfolio Start /-->
 <section id="work" class="band">
   <div class="band-h rv">
-    <div><span class="idx">02 — Portfolio</span><h2>Portfolio - Legacy</h2></div>
+    <div><span class="idx">03 — Portfolio</span><h2>Portfolio - Legacy</h2></div>
     <p>  Some of the most important moments of my career in public security.
 </p>
   </div>
@@ -529,136 +614,7 @@
 </div>
 <!--/ Quotes End /-->
 
-<!--/ Deduction Start /-->
-<section id="blog" class="band">
-  <div class="band-h rv">
-    <div><span class="idx">03 — Deduction</span><h2>Investigations &amp; Articles</h2></div>
-    <p>Storytelling of moments that describe a little about me in a different context — real events, told with images
-      generated by artificial intelligence.</p>
-  </div>
 
-  <div class="posts">
-
-    <a class="post rv" href="pages/imitation_learning.html">
-      <div class="ph"><img src="img/work-8.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Article</span>
-        <h3>The Imitation Game to Imitation Learning</h3>
-        <p>Egocentric Capture of Human Inspection Behaviour for Autonomous Drone-Based Infrastructure Assessment</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>Jan 2027</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/imitation_game.html">
-      <div class="ph"><img src="img/work-7.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Article</span>
-        <h3>The Imitation Game in Police Intelligence Systems</h3>
-        <p>Data-Criminis: paper archives to sub-second search, and integration with the national SINESP database.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>Oct 2024</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/dark_day.html">
-      <div class="ph"><img src="img/work-1.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Law Enforcement</span>
-        <h3>Dark Day</h3>
-        <p>A call every fifteen minutes, six of them completed, and the year it took to feel any of it.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>14 May 2022</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/mind_palace.html">
-      <div class="ph"><img src="img/work-2.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Science of Deduction</span>
-        <h3>Mind Palace</h3>
-        <p>A poet walks out of a collapsing banquet hall, walks back in inside his mind, and the art of memory is born.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>24 Mar 2020</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/celestial_body.html">
-      <div class="ph"><img src="img/work-3.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Science of Deduction</span>
-        <h3>The Woman</h3>
-        <p>A friendship in a town called Nowhere, and the price of staying on course.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>02 Dec 2019</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/taxi.html">
-      <div class="ph"><img src="img/work-4.2.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Science of Deduction</span>
-        <h3>Bluff in the Taxi</h3>
-        <p>A stranger, a shared ride, and a 9mm that may never have existed.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>8 Aug 2022</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/lies.html">
-      <div class="ph"><img src="img/work-5.3.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Science of Deduction</span>
-        <h3>Do Not Believe Her Lies</h3>
-        <p>Case study — a pink study, an investigation, and the anatomy of deception.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>06 Jun 2022</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post rv" href="pages/daddy.html">
-      <div class="ph"><img src="img/work-4.2.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Personal Story</span>
-        <h3>Daddy's Little Angel</h3>
-        <p>A sad story about a young girl and the difficult times we are living through.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>—</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="post soon rv" href="pages/the_eye.html">
-      <div class="ph"><img src="img/work-6.0.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
-      <div class="bd">
-        <span class="cat">Science of Deduction</span>
-        <h3>The Eye</h3>
-        <p>Case study — mastering the art of perception.</p>
-        <div class="ft">
-          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
-          <span>Coming soon</span>
-        </div>
-      </div>
-    </a>
-
-  </div>
-</section>
-<!--/ Deduction End /-->
 
 <!--/ SDGs Start /-->
 <section id="sdg" class="band">
@@ -713,6 +669,90 @@
   </p>
 </section>
 <!--/ SDGs End /-->
+
+<!--/ Storytelling Start /-->
+<section id="stories" class="band">
+  <div class="band-h rv">
+    <div><span class="idx">05 — Storytelling</span><h2>Storytelling</h2></div>
+    <p>Storytelling of moments that describe a little about me in a different context — real events, told with images
+      generated by artificial intelligence.</p>
+  </div>
+
+  <div class="posts">
+
+    <a class="post rv" href="pages/dark_day.html">
+      <div class="ph"><img src="img/work-1.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Law Enforcement</span>
+        <h3>Dark Day</h3>
+        <p>A call every fifteen minutes, six of them completed, and the year it took to feel any of it.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>14 May 2022</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" href="pages/celestial_body.html">
+      <div class="ph"><img src="img/work-3.2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Science of Deduction</span>
+        <h3>The Woman</h3>
+        <p>A friendship in a town called Nowhere, and the price of staying on course.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>02 Dec 2019</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" href="pages/lies.html">
+      <div class="ph"><img src="img/work-5.3.png" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Science of Deduction</span>
+        <h3>Do Not Believe Her Lies</h3>
+        <p>Case study — a pink study, an investigation, and the anatomy of deception.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>06 Jun 2022</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="post rv" aria-disabled="true">
+      <div class="ph"><img src="img/work-4.2.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"></div>
+      <div class="bd">
+        <span class="cat">Personal Story</span>
+        <h3>Daddy's Little Angel</h3>
+        <p>A sad story about a young girl and the difficult times we are living through.</p>
+        <div class="ft">
+          <span class="au"><img src="img/angell.jpg" alt="" onerror="this.remove()">Angell Bëlger</span>
+          <span>Coming soon</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+<!--/ Storytelling End /-->
+
+<!--/ The Final Problem Start /-->
+<section id="final" class="band">
+  <div class="band-h rv">
+    <div><span class="idx">06 — The Final Problem</span><h2>The Final Problem</h2></div>
+  </div>
+
+  <div class="fp rv">
+    <figure class="fp-photo">
+      <img src="img/final-problem.webp" width="1100" height="1466" alt="Angell Bëlger on Tower Bridge, London, at night" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='img/final-problem.jpg'">
+    </figure>
+    <div class="fp-text">
+      <span class="fp-tag glass">Coming soon</span>
+      <p class="fp-q">What is the final problem?</p>
+    </div>
+  </div>
+</section>
+<!--/ The Final Problem End /-->
 
 <!--/ Contact + Footer Start /-->
 <div class="contact-band plx">
@@ -860,8 +900,9 @@
     var pos = window.scrollY + 140, current = links[0];
     links.forEach(function (a) {
       var sec = document.querySelector(a.getAttribute('href'));
-      if (sec && sec.offsetTop <= pos) current = a;
+      if (sec && sec.getBoundingClientRect().top + window.scrollY <= pos) current = a;   // page position, not offsetParent's
     });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = links[links.length - 1];
     links.forEach(function (a) { a.classList.toggle('active', a === current); });
   }
 

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Southern Wind — Angell Bëlger</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="The Southern Wind — he came from the South: the project that moved the paperwork of Altamira’s Municipal Secretariat of Public Security into one system, centralised at segmuc.altamira.pa.gov.br." name="description">
+  <meta content="The Southern Wind, SEGMUC, Altamira, digital transformation, Data-Criminis, D.A.R.I.A, public security, Angell Belger" name="keywords">
+
+  <!-- Favicons -->
+  <link href="../img/favicon.png" rel="icon">
+  <link href="../img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+
+  <!-- Article Stylesheet -->
+  <link href="../css/article.css" rel="stylesheet">
+  <!-- Liquid visual system -->
+  <link href="../css/liquid.css" rel="stylesheet">
+  <link href="../css/liquid-pages.css" rel="stylesheet">
+  <style>
+    .hero-credit{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);}
+    /* Moriarty's web */
+    .web{margin:34px 0 46px;padding:26px 10px 18px;border-radius:20px;background:radial-gradient(60% 60% at 50% 50%,rgba(143,211,255,.07),transparent 70%);box-shadow:inset 0 0 0 1px var(--line-soft);}
+    .web svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;overflow:visible;}
+    .web .rings polygon{fill:none;stroke:rgba(255,255,255,.12);stroke-width:1;}
+    .web .spokes line{stroke:rgba(143,211,255,.42);stroke-width:1;stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 1.6s var(--ease-out);}
+    .web.in .spokes line{stroke-dashoffset:0;}
+    .web .spokes line:nth-child(2){transition-delay:.08s}.web .spokes line:nth-child(3){transition-delay:.16s}.web .spokes line:nth-child(4){transition-delay:.24s}
+    .web .spokes line:nth-child(5){transition-delay:.32s}.web .spokes line:nth-child(6){transition-delay:.4s}.web .spokes line:nth-child(7){transition-delay:.48s}.web .spokes line:nth-child(8){transition-delay:.56s}
+    .web .nodes circle{fill:#8fd3ff;filter:drop-shadow(0 0 6px rgba(143,211,255,.9));}
+    .web .nodes text{fill:rgba(236,239,245,.82);font-family:Inter,system-ui,sans-serif;font-size:12.5px;}
+    .web .nodes g{opacity:0;transition:opacity .8s var(--ease) .9s;}
+    .web.in .nodes g{opacity:1;}
+    .web .core circle{fill:rgba(10,12,17,.92);stroke:#a59bff;stroke-width:1.2;filter:drop-shadow(0 0 14px rgba(165,155,255,.6));}
+    .web .core text{fill:#fff;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-anchor:middle;}
+    .web.in .core circle{animation:quiver 3.2s ease-in-out 1.6s infinite;}
+    @keyframes quiver{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+    .web figcaption{text-align:center;margin-top:10px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);}
+    @media (max-width:640px){.web .nodes text{font-size:15px;}}
+    @media (prefers-reduced-motion:reduce){.web .spokes line{stroke-dashoffset:0;transition:none}.web .nodes g{opacity:1;transition:none}.web.in .core circle{animation:none}}
+  </style>
+</head>
+
+<body id="page-top" class="liquid pg">
+
+<!-- parallax background stage -->
+<div class="stage" aria-hidden="true">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="grid"></div>
+  <div class="dust"></div>
+  <div class="vignette"></div>
+</div>
+
+
+<div class="progress"><i id="bar"></i></div>
+
+<!--/ Nav Start /-->
+<nav class="nav-b" id="mainNav">
+  <div class="nav-inner glass">
+    <a class="nav-brand" href="../index.html">Angell Bëlger</a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../cv.html">CV</a></li>
+      <li><a href="../index.html#blog" class="active">Projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<!--/ Nav End /-->
+
+<!--/ Hero Start /-->
+<header class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <img src="../img/work-10.webp" alt="" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='../img/work-10.jpg'">
+  </div>
+  <div class="hero-inner">
+    <span class="kicker">Project &nbsp;·&nbsp; SEGMUC</span>
+    <h1 class="hero-title">The Southern Wind</h1>
+    <p class="hero-dek">He came from the South.</p>
+    <span class="hero-credit">Illustration</span>
+  </div>
+</header>
+<!--/ Hero End /-->
+
+<div class="sheet-wrap">
+  <div class="sheet">
+
+    <!-- ================= ARTICLE ================= -->
+    <article class="story">
+
+      <div class="byline">
+        <span class="avatar">AB</span>
+        <div>
+          <div class="who">Angell Bëlger</div>
+          <div class="when">Project &nbsp;·&nbsp; segmuc.altamira.pa.gov.br</div>
+        </div>
+        <span class="spacer"></span>
+        <span class="read-time">Project</span>
+      </div>
+
+      <div class="prose">
+
+        <p class="pull">
+          “There’s an east wind coming, Watson.”
+          <cite>Arthur Conan Doyle, His Last Bow (1917)</cite>
+        </p>
+
+        <p>
+          In Holmes’s last adventure, the east wind is the cold wind that sweeps away the old order before a new one begins. Winds are named for where they come from — and this one came from the South. After years in the south of Brazil, Mr. Bëlger arrived in Altamira, in the north, and set out to remove the paperwork from the Municipal Secretariat of Public Security, putting everything it records, issues and verifies into one digital system, centralised at <a href="https://segmuc.altamira.pa.gov.br/" target="_blank" rel="noopener">segmuc.altamira.pa.gov.br</a>.
+        </p>
+
+        <h2>What the wind carried away</h2>
+
+        <p>
+          Paper is slow to search, easy to lose and impossible to verify from a distance. Each process below left the drawer and became a service:
+        </p>
+
+        <ul class="feat">
+          <li><strong>Police reports</strong> — registered in <a href="../softwares/data-criminis.html">Data-Criminis</a> instead of on paper, and linked to other databases.</li>
+          <li><strong>Duty schedules</strong> — generated by the system as a numbered, versioned Operational Service Schedule, ready to print.</li>
+          <li><strong>Functional identity cards</strong> — issued from the agent’s digital record and verifiable online by registration number.</li>
+          <li><strong>Correctional certificates</strong> — the Inspectorate’s negative certificate is issued and validated online by code, with a three-month validity.</li>
+          <li><strong>Public services</strong> — transport-pass requests and an institutional e-mail service, available through the Secretariat’s site.</li>
+          <li><strong>Investigation support</strong> — <a href="../softwares/daria.html">D.A.R.I.A</a>, an AI assistant for analysing police reports, in development.</li>
+        </ul>
+
+        <figure class="shot">
+          <div class="frame"><img src="../img/screen/segmuc/04-authenticity.webp" alt="SEGMUC legislation list and document authenticity panel" loading="lazy" decoding="async"></div>
+          <figcaption><b>01</b>Anyone can verify a SEGMUC certificate or ID card against the official database.</figcaption>
+        </figure>
+
+        <h2>One address</h2>
+
+        <p>
+          Everything lives under a single domain. Citizens reach the Secretariat’s institutions, legislation and services on the public website; agents enter the internal platforms through one systems portal — Data-Criminis, D.A.R.I.A, SINESP and Alert Brazil, side by side.
+        </p>
+
+        <figure class="shot">
+          <div class="frame"><img src="../img/screen/segmuc/05-systems.webp" alt="SEGMUC systems portal: Alert Brazil, cPanel, DARIA, Data-Criminis v7 and SINESP" loading="lazy" decoding="async"></div>
+          <figcaption><b>02</b>The systems portal — one entry point for the Secretariat’s platforms.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="frame"><img src="../img/screen/data-criminis/03-operations.webp" alt="Data-Criminis operational modules" loading="lazy" decoding="async"></div>
+          <figcaption><b>03</b>Inside Data-Criminis: reports, weapons and vehicle inventories, shift exchanges and the duty scale.</figcaption>
+        </figure>
+
+        <h2>A spider at the centre of the web</h2>
+
+        <p class="pull">
+          “He sits motionless, like a spider in the centre of its web, but that web has a thousand radiations, and he knows well every quiver of each of them.”
+          <cite>Arthur Conan Doyle, The Final Problem (1893)</cite>
+        </p>
+
+        <p>
+          Holmes said it of Moriarty, who sat unseen at the centre of London’s crime. The Southern Wind builds the same shape for the other side of the law. SEGMUC sits at the centre; every report, schedule, identity card, certificate and system is a thread that leads back to it. When something moves at the edge — a report filed, a document checked, an alert raised — the centre feels it.
+        </p>
+
+        <figure class="web rv" aria-label="SEGMUC at the centre of a web of systems and services">
+          <svg viewBox="-260 -230 520 460" role="img">
+            <g class="rings">
+              <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30"/>
+              <polygon points="0,-110 95,-55 95,55 0,110 -95,55 -95,-55"/>
+              <polygon points="0,-160 139,-80 139,80 0,160 -139,80 -139,-80"/>
+            </g>
+            <g class="spokes">
+              <line x1="0" y1="0" x2="0" y2="-185"/><line x1="0" y1="0" x2="160" y2="-92"/><line x1="0" y1="0" x2="160" y2="92"/>
+              <line x1="0" y1="0" x2="0" y2="185"/><line x1="0" y1="0" x2="-160" y2="92"/><line x1="0" y1="0" x2="-160" y2="-92"/>
+              <line x1="0" y1="0" x2="92" y2="-160"/><line x1="0" y1="0" x2="-92" y2="160"/>
+            </g>
+            <g class="nodes">
+              <g transform="translate(0,-185)"><circle r="5"/><text y="-14" text-anchor="middle">Data-Criminis</text></g>
+              <g transform="translate(160,-92)"><circle r="5"/><text x="12" y="4" text-anchor="start">D.A.R.I.A</text></g>
+              <g transform="translate(160,92)"><circle r="5"/><text x="12" y="4" text-anchor="start">Duty schedules</text></g>
+              <g transform="translate(0,185)"><circle r="5"/><text y="24" text-anchor="middle">Public website</text></g>
+              <g transform="translate(-160,92)"><circle r="5"/><text x="-12" y="4" text-anchor="end">Certificates</text></g>
+              <g transform="translate(-160,-92)"><circle r="5"/><text x="-12" y="4" text-anchor="end">ID cards</text></g>
+              <g transform="translate(92,-160)"><circle r="5"/><text x="12" y="-4" text-anchor="start">SINESP</text></g>
+              <g transform="translate(-92,160)"><circle r="5"/><text x="-12" y="18" text-anchor="end">Police reports</text></g>
+            </g>
+            <g class="core"><circle r="30"/><text y="5">SEGMUC</text></g>
+          </svg>
+          <figcaption>Every thread leads back to one centre.</figcaption>
+        </figure>
+
+        <h2>Why it matters</h2>
+
+        <p>
+          A record that exists only on paper exists in one place, for one person, at one time. Moved into a system, the same record can be searched in seconds, shared with the agencies that need it, audited, and verified by any citizen holding the document. That is the change The Southern Wind set out to make: not more technology for its own sake, but public security that remembers, answers and can be checked.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn-ink" href="https://segmuc.altamira.pa.gov.br/" target="_blank" rel="noopener">Visit segmuc.altamira.pa.gov.br</a>
+          <a class="btn-line" href="../softwares/government.html">The website</a>
+        </div>
+
+      </div>
+
+      <div class="endmark">
+        <span class="sq"></span>
+        <span class="note">A project by Angell Bëlger</span>
+      </div>
+
+    </article>
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="side">
+      <div class="side-sticky">
+
+        <div class="side-block">
+          <h3 class="side-h">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg>
+            Links
+          </h3>
+          <ul class="links">
+            <li><a href="https://segmuc.altamira.pa.gov.br/" target="_blank" rel="noopener"><span>Official website</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a href="https://segmuc.altamira.pa.gov.br/servico.php" target="_blank" rel="noopener"><span>All services</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <h3 class="side-h">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+            Threads of the web
+          </h3>
+          <ul class="toc">
+            <li><a href="../softwares/data-criminis.html"><span class="n">Intranet</span>Data-Criminis</a></li>
+            <li><a href="../softwares/government.html"><span class="n">Website</span>Government</a></li>
+            <li><a href="../softwares/code_generator.html"><span class="n">Identities</span>QR Bird</a></li>
+            <li><a href="../softwares/daria.html"><span class="n">AI</span>D.A.R.I.A</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!--/ Footer Start /-->
+<footer class="foot">
+  <p>&copy; 2026 <strong>Belger Company LTDA</strong>. All rights related to images and texts on this website reserved.</p>
+  <div class="credits">Designed by Angell Bëlger</div>
+</footer>
+<!--/ Footer End /-->
+
+<a href="#page-top" class="to-top glass" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15l6-6 6 6"/></svg>
+</a>
+
+<script src="../js/liquid.js" defer></script>
+
+</body>
+</html>
